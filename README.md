@@ -130,14 +130,6 @@ Web projects exploring UI and security concepts.
   <img src="https://streak-stats.demolab.com?user=nandishpatil16&theme=tokyonight&hide_border=true&background=0d1117&ring=00d4ff&fire=1f6feb&currStreakLabel=00d4ff" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nandishpatil16&bg_color=0d1117&color=00d4ff&line=1f6feb&point=ffffff&area=true&hide_border=true" width="100%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=nandishpatil16&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
-</p>
-
 ---
 
 ## 🐍 Contribution Snake
